@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RotinaPro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>RotinaPro</h1>
+      <p class="subtitle">Organize sua rotina com simplicidade</p>
+    </header>
+
+    <div class="input-area">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="Descreva sua tarefa..."
+        maxlength="150"
+      />
+      <button id="addBtn">Adicionar</button>
+    </div>
+
+    <div class="stats">
+      <span id="totalCount">0 tarefa(s)</span>
+      <span id="doneCount">0 concluída(s)</span>
+    </div>
+
+    <ul id="taskList"></ul>
+
+    <p class="empty-msg" id="emptyMsg">Nenhuma tarefa cadastrada ainda.</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
